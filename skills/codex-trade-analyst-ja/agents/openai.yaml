@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Trade Analyst JA"
+  short_description: "Japanese multi-agent market research workflow."
+  default_prompt: "Use $codex-trade-analyst-ja to analyze AAPL and create a Japanese report."

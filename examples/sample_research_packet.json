@@ -1,0 +1,77 @@
+{
+  "ticker": "AAPL",
+  "company": "Apple Inc.",
+  "as_of": "2026-04-24",
+  "horizon": "swing to intermediate-term research sample",
+  "scores": {
+    "technical": 72,
+    "fundamental": 80,
+    "sentiment": 66,
+    "risk": 61,
+    "thesis": 73
+  },
+  "weights": {
+    "technical": 0.25,
+    "fundamental": 0.25,
+    "sentiment": 0.2,
+    "risk": 0.15,
+    "thesis": 0.15
+  },
+  "levels": {
+    "entry": "$178-$182",
+    "target": "$198-$205",
+    "stop": "$168"
+  },
+  "risk_reward": "2.4:1",
+  "position_example": "3-5%",
+  "chart_data": {
+    "price_history": [
+      {"label": "W-11", "close": 168.4},
+      {"label": "W-10", "close": 171.2},
+      {"label": "W-9", "close": 174.1},
+      {"label": "W-8", "close": 172.8},
+      {"label": "W-7", "close": 176.5},
+      {"label": "W-6", "close": 181.0},
+      {"label": "W-5", "close": 179.4},
+      {"label": "W-4", "close": 183.2},
+      {"label": "W-3", "close": 186.7},
+      {"label": "W-2", "close": 184.6},
+      {"label": "W-1", "close": 188.1},
+      {"label": "Now", "close": 190.3}
+    ],
+    "sector_comparison": [
+      {"name": "AAPL", "relative_strength": 72},
+      {"name": "Technology", "relative_strength": 68},
+      {"name": "Nasdaq 100", "relative_strength": 64},
+      {"name": "S&P 500", "relative_strength": 57},
+      {"name": "Consumer HW", "relative_strength": 61}
+    ]
+  },
+  "agent_findings": {
+    "technical": [
+      "The fixture assumes price is above major moving averages with constructive pullback behavior.",
+      "A break below the invalidation area would weaken the setup.",
+      "Volume confirmation is required before upgrading confidence."
+    ],
+    "fundamental": [
+      "The company has strong profitability, durable ecosystem advantages, and recurring services revenue.",
+      "Valuation remains a constraint if growth slows.",
+      "Guidance and margin commentary are the most important update points."
+    ],
+    "sentiment": [
+      "Narrative tone is constructive but partially priced in.",
+      "Analyst posture should be rechecked with current sources.",
+      "Crowding risk rises if the setup becomes too consensus-driven."
+    ],
+    "risk": [
+      "Main risks are earnings gap, broad market drawdown, currency pressure, and valuation compression.",
+      "Stops are research levels and do not guarantee execution.",
+      "Position sizing should be conservative until live data confirms the setup."
+    ],
+    "thesis": [
+      "The thesis is conditionally constructive if product-cycle and services catalysts remain intact.",
+      "The setup requires current data verification before any real decision.",
+      "The view changes if price loses the invalidation area or guidance deteriorates."
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "ticker": "7203.T",
+  "company": "トヨタ自動車",
+  "market": "JP",
+  "segment": "東証プライム",
+  "currency": "JPY",
+  "trading_unit": "100株単位",
+  "fixture_name": "examples/sample_research_packet_jp.json",
+  "as_of": "2026-04-24",
+  "horizon": "swing to intermediate-term research sample",
+  "scores": {
+    "technical": 68,
+    "fundamental": 78,
+    "sentiment": 62,
+    "risk": 58,
+    "thesis": 70
+  },
+  "weights": {
+    "technical": 0.25,
+    "fundamental": 0.25,
+    "sentiment": 0.2,
+    "risk": 0.15,
+    "thesis": 0.15
+  },
+  "levels": {
+    "entry": "2,850-2,950円",
+    "target": "3,200-3,350円",
+    "stop": "2,680円"
+  },
+  "risk_reward": "2.1:1",
+  "position_example": "2-4%",
+  "chart_data": {
+    "price_history": [
+      {"label": "W-11", "close": 2680},
+      {"label": "W-10", "close": 2745},
+      {"label": "W-9", "close": 2810},
+      {"label": "W-8", "close": 2788},
+      {"label": "W-7", "close": 2865},
+      {"label": "W-6", "close": 2920},
+      {"label": "W-5", "close": 2895},
+      {"label": "W-4", "close": 2960},
+      {"label": "W-3", "close": 3015},
+      {"label": "W-2", "close": 2988},
+      {"label": "W-1", "close": 3040},
+      {"label": "Now", "close": 3075}
+    ],
+    "sector_comparison": [
+      {"name": "7203.T", "relative_strength": 68},
+      {"name": "輸送用機器", "relative_strength": 63},
+      {"name": "TOPIX", "relative_strength": 58},
+      {"name": "日経平均", "relative_strength": 60},
+      {"name": "自動車同業", "relative_strength": 61}
+    ]
+  },
+  "agent_findings": {
+    "technical": [
+      "The fixture assumes a constructive but not confirmed trend setup in yen terms.",
+      "A close below the invalidation area would weaken the tactical case.",
+      "TOPIX and auto-sector relative strength should be checked before upgrading confidence."
+    ],
+    "fundamental": [
+      "The company has global scale, manufacturing depth, hybrid strength, and strong cash generation.",
+      "Margins remain sensitive to FX, raw materials, incentives, and regional demand.",
+      "Guidance, shareholder returns, and EV/software strategy are key update points."
+    ],
+    "sentiment": [
+      "Narrative is mixed-positive around shareholder returns and hybrid demand.",
+      "FX and China/US demand headlines can quickly shift sentiment.",
+      "Current analyst posture and domestic news flow must be rechecked with live sources."
+    ],
+    "risk": [
+      "Main risks are yen appreciation, global auto-cycle slowdown, policy changes, recalls, and broad Japan equity drawdown.",
+      "Stops are research levels and do not guarantee execution around earnings or market gaps.",
+      "Sizing should account for 100-share trading units and portfolio yen exposure."
+    ],
+    "thesis": [
+      "The thesis is conditionally constructive if earnings resilience and shareholder returns remain intact.",
+      "The setup requires confirmation from current price, volume, TOPIX context, FX, and company disclosures.",
+      "The view changes if guidance deteriorates or price loses the invalidation area."
+    ]
+  }
+}
