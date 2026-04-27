@@ -72,6 +72,9 @@ The Japanese report must include:
 - Research-only disclaimer.
 - Data freshness and source list.
 - Composite score table.
+- PDF reports must include a visual analysis summary whenever enough data is available: five-axis score radar, price chart, and sector/index comparison bars.
+- Markdown used for PDF rendering must include a `<!-- chart-data: {...} -->` JSON comment with `scores`, `price_history`, and `sector_comparison` when those datasets are available.
+- If chart source data is unavailable, keep the visual analysis summary section and clearly state which chart data could not be verified.
 - Entry, target, stop, and invalidation levels when evidence supports them.
 - Risk/reward explanation.
 - Position sizing only as an example.
